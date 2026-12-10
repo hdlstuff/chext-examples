@@ -46,7 +46,7 @@ struct Testbench : public chext_test::TestBenchBase {
 
         dut.clock(clock);
         dut.reset(reset);
-        memory.spawn(dut.M_AXI);
+        //memory.spawn(dut.M_AXI);
     }
 
     Example3 dut;
@@ -60,7 +60,7 @@ private:
 
     void entry() override {
         resetDut();
-
+        memory.spawn(dut.M_AXI);
         uint32_t* data = (uint32_t*)memoryHandler->data();
 
         for (int i = 0; i < 32; ++i)
