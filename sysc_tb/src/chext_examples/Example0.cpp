@@ -70,19 +70,19 @@ private:
 
         SC_SPAWN_TO(j) {
             for (int i = 0; i < 1024; ++i)
-                dut.io_source.send(sc_bv<32>(98));
+                dut.io_source.send(static_cast<std::uint32_t>(98));
         };
 
         SC_SPAWN_TO(j) {
             for (int i = 0; i < 1024; ++i) {
-                auto x = dut.io_sink0.receive().to_int64();
+                std::uint32_t x = dut.io_sink0.receive();
                 fmt::println("sink0: {} @{}", x, sc_time_stamp().to_string());
             }
         };
 
         SC_SPAWN_TO(j) {
             for (int i = 0; i < 1024; ++i) {
-                auto x = dut.io_sink1.receive().to_int64();
+                std::uint32_t x = dut.io_sink1.receive();
                 fmt::println("sink1: {} @{}", x, sc_time_stamp().to_string());
             }
         };

@@ -72,7 +72,7 @@ private:
             const char* name = "canberk";
             int i = 0;
             while (true) {
-                dut.io_sourceA.send(sc_bv<32>((int)name[i]));
+                dut.io_sourceA.send(static_cast<std::uint32_t>(name[i]));
                 i = (i + 1) % 7;
             }
         };
@@ -81,23 +81,23 @@ private:
             const char* name = "Example";
             int i = 0;
             while (true) {
-                dut.io_sourceB.send(sc_bv<32>((int)name[i]));
+                dut.io_sourceB.send(static_cast<std::uint32_t>(name[i]));
                 i = (i + 1) % 5;
             }
         };
 
         SC_SPAWN_TO(j) {
             while (true) {
-                auto x = dut.io_sink.receive().to_int64();
+                auto x = dut.io_sink.receive();
                 fmt::println("sink: '{}' @{}", (char)x, sc_time_stamp().to_string());
             }
         };
 
         SC_SPAWN_TO(j) {
-            dut.io_sourceSelect.send({ .sourceId = 0, .count = 7 });
-            dut.io_sourceSelect.send({ .sourceId = 1, .count = 5 });
-            dut.io_sourceSelect.send({ .sourceId = 0, .count = 7 });
-            dut.io_sourceSelect.send({ .sourceId = 1, .count = 5 });
+            dut.io_sourceSelect.send({ .sourceId = 0, .count = 3 });
+            dut.io_sourceSelect.send({ .sourceId = 1, .count = 7 });
+            dut.io_sourceSelect.send({ .sourceId = 0, .count = 5 });
+            dut.io_sourceSelect.send({ .sourceId = 1, .count = 7 });
         };
 
         j.wait();
