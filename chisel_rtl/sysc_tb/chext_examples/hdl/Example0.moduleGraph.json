@@ -1,0 +1,261 @@
+{
+  "name" : "Example0",
+  "path" : "/",
+  "sources" : [
+    {
+      "path" : "/io_source",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "sinks" : [
+    {
+      "path" : "/io_sink1",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/io_sink0",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "wires" : [
+    {
+      "path" : "/fork0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_result",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_result_1",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_sinkBuffer1_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "components" : [
+    {
+      "path" : "/fork0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/io_source",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/fork0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/fork0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/fork0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/io_sink0",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/fork0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_sinkBuffer1_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/fork0_sinkBuffer1_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/io_sink1",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/fork0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/fork0_sinkBuffer1_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    }
+  ],
+  "children" : [
+  ],
+  "args" : {
+    
+  }
+}

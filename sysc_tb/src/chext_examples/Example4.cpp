@@ -1,8 +1,9 @@
-#include <Example0.hpp>
+#include <Example4.hpp>
 
 #include <chext_test/amba/axi4/full/ReadWriteTester.hpp>
 #include <chext_test/amba/axi4/full/Transaction.hpp>
 #include <chext_test/chext_test.hpp>
+#include <chext_test/deadlock/deadlock.hpp>
 #include <chext_test/util/Spawn.hpp>
 
 #include <chext_test/amba/axi4/lite/hal.hpp>
@@ -35,55 +36,72 @@ struct Testbench : public chext_test::TestBenchBase {
         , SC_NAMED(dut)
         , SC_NAMED(clock, sc_time(2, SC_NS))
         , SC_NAMED(reset)
-    // , memoryHandler { std::make_shared<amba::axi4::full::BasicMemoryHandler>(8ull << 30, 0x0) }
-    // , SC_NAMED(
-    //       memory,
-    //       memoryHandler,
-    //       16, 16,
-    //       sc_time(120, SC_NS), sc_time(120, SC_NS),
-    //       true // log memory accesses
-    //   )
     {
 
         dut.clock(clock);
         dut.reset(reset);
-        // memory.spawn(dut.M_AXI);
     }
 
-    Example0 dut;
+    Example4 dut;
 
 private:
     sc_clock clock;
     sc_signal<bool> reset;
 
-    // std::shared_ptr<amba::axi4::full::BasicMemoryHandler> memoryHandler;
-    // amba::axi4::full::Memory memory;
-
     void entry() override {
         resetDut();
 
-        // dut.io_source.send(sc_bv<32>(98));
-        // fmt::println("sink0: {}", dut.io_sink0.receive().to_int64());
-        // fmt::println("sink1: {}", dut.io_sink1.receive().to_int64());
-
         sc_join j;
 
+        auto sendString = [this](const std::string& s) {
+            for (auto c : s) {
+                dut.sourceTask.send({ .last = false, .data = (unsigned char)c });
+            }
+            dut.sourceTask.send({ .last = true, .data = 0 });
+        };
+
+        auto readString = [this]() {
+            std::string result;
+            while (true) {
+                auto x = dut.sinkResult.receive();
+                if (x.last) {
+                    break;
+                }
+                result.push_back((char)x.data);
+            }
+            return result;
+        };
+
+        fmt::println("No Deadlock Test");
+
         SC_SPAWN_TO(j) {
-            for (int i = 0; i < 1024; ++i)
-                dut.io_source.send(98);
+            sendString("ab");
+            sendString("d");
+            sendString("g");
+            sendString("hi");
         };
 
         SC_SPAWN_TO(j) {
-            for (int i = 0; i < 1024; ++i) {
-                auto x = dut.io_sink0.receive();
-                fmt::println("sink0: {} @{}", x, sc_time_stamp().to_string());
+            for (int i = 0; i < 4; ++i) {
+                auto result = readString();
+                fmt::println("sink: '{}' @{}", result, sc_time_stamp().to_string());
             }
         };
 
+        j.wait();
+
+        fmt::println("Deadlock Test");
         SC_SPAWN_TO(j) {
-            for (int i = 0; i < 1024; ++i) {
-                auto x = dut.io_sink1.receive();
-                fmt::println("sink1: {} @{}", x, sc_time_stamp().to_string());
+            sendString("abasdfasdf");
+            sendString("d");
+            sendString("g");
+            sendString("hi");
+        };
+
+        SC_SPAWN_TO(j) {
+            for (int i = 0; i < 4; ++i) {
+                auto result = readString();
+                fmt::println("sink: '{}' @{}", result, sc_time_stamp().to_string());
             }
         };
 
@@ -104,12 +122,13 @@ private:
         wait(clock.negedge_event());
     }
 };
-
 int sc_main(int argc, char** argv) {
+    chext_test::deadlock::enable(); // before the DUT is constructed
     Verilated::commandArgs(argc, argv);
     Verilated::traceEverOn(true);
 
     Testbench tb;
+    chext_test::deadlock::registerModule(tb.dut.getVerilatedModule(), MODULE_GRAPH);
     sc_start(SC_ZERO_TIME);
 
     std::unique_ptr<VerilatedVcdSc> trace_file = std::make_unique<VerilatedVcdSc>();
@@ -117,7 +136,9 @@ int sc_main(int argc, char** argv) {
     trace_file->open("MyTestBench.vcd");
 
     sc_start(sc_time(1, SC_US));
+    chext_test::deadlock::check(tb.dut.getVerilatedModule()); // prints any cycles
     trace_file->close();
 
+    chext_test::deadlock::unregisterModule(tb.dut.getVerilatedModule());
     return 0;
 }

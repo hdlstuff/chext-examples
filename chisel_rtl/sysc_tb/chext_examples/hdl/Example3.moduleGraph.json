@@ -1,0 +1,6970 @@
+{
+  "name" : "Example3",
+  "path" : "/",
+  "sources" : [
+    {
+      "path" : "/sourceTask",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "sinks" : [
+    {
+      "path" : "/sinkResult",
+      "tpe" : "chext.elastic.Interface[Example3_Result]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "wires" : [
+    {
+      "path" : "/dut/m_axi_st_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/m_axi_rd_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/sourceTask",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_0_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_0_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_0_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_1_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_1_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_1_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/m_axi_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/s_axi_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/m_axi_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/s_axi_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/s_axi_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/m_axi_st_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/m_axi_st_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/m_axi_rd_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/sinkResult",
+      "tpe" : "chext.elastic.Interface[Example3_Result]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_0_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_0_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_1_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi_1_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/m_axi_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/s_axi_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/m_axi_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/m_axi_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/s_axi_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform0_result",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform1_result",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_zero0_interface",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_sourceResult",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_sinkA",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_sinkB",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_join0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform1_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[Example3_Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0_init",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0_result",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_transform0_x$1",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_mux0_x$11",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0_x$16",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_transform0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_opB",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_mux0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_temp",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_opA",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_result",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_demux1_result",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_mux0_result",
+      "tpe" : "chext.elastic.Interface[Bool]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_disposed",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_temp",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/m_axi_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/sourceTask",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/m_axi_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/sourceData",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/sourceTask",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/m_axi_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/sinkResult",
+      "tpe" : "chext.elastic.Interface[ReadResult_LastValid]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/m_axi_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/m_axi_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/sinkResult",
+      "tpe" : "chext.elastic.Interface[StoreResult]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_result",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_result_1",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_result_2",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/wireLength",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/wireTask",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/repeat0_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/wireSelect",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/wireSource0",
+      "tpe" : "chext.elastic.Interface[ReadResult_LastValid]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/drop0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[ReadResult_LastValid]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/wireSource1",
+      "tpe" : "chext.elastic.Interface[ReadResult_LastValid]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/m_axi_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/sourceTask",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/m_axi_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/sinkResult",
+      "tpe" : "chext.elastic.Interface[ReadResult_Last]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/taskFiltered",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/fork0_result",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/fork0_result_1",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/taskAR",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/taskR",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_transform0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[ChunkTask]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_transform0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_wireLengthUser",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_wireIndexLastUser",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_chunk0/source",
+      "tpe" : "chext.elastic.Interface[ChunkTask]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_chunk0/sink",
+      "tpe" : "chext.elastic.Interface[ChunkResult]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/fork0_result",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/fork0_result_1",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/taskAW",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/taskB",
+      "tpe" : "chext.elastic.Interface[Task]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/b_transform0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[UInt<0>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/b_wireUser",
+      "tpe" : "chext.elastic.Interface[UInt<0>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_arBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_rBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_awBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_wBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_bBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_arBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_rBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_awBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_wBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_bBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__0_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__0_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__1_ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__1_r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__0_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__0_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__0_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__1_aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__1_w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__1_b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__ar",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__aw",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__w",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__r",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__b",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_arBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_rBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_awBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_wBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[WriteDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_bBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_fork0_result",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_fork0_result_1",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_demuxInput",
+      "tpe" : "chext.elastic.Interface[ReadDataChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_demuxSelect",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_queuePort_source",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_queuePort_sink",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_fork1_result",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_fork1_result_1",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_demuxInput",
+      "tpe" : "chext.elastic.Interface[WriteResponseChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_demuxSelect",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_transform0_result",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_result",
+      "tpe" : "chext.elastic.Interface[ReadAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_transform0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[AddrLenSizeBurstBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ewireOffset",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_addressGenerator/source",
+      "tpe" : "chext.elastic.Interface[AddrLenSizeBurstBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_addressGenerator/sink",
+      "tpe" : "chext.elastic.Interface[AddrSizeLastBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_transform0_result",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_result",
+      "tpe" : "chext.elastic.Interface[WriteAddressChannel]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_transform0_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[AddrLenSizeBurstBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_ewireOffset",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_addressGenerator/source",
+      "tpe" : "chext.elastic.Interface[AddrLenSizeBurstBundle]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_addressGenerator/sink",
+      "tpe" : "chext.elastic.Interface[AddrSizeLastBundle]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "components" : [
+    {
+      "path" : "/rd_axi4fConnect0",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/dut/m_axi_rd_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/rd_upscale/s_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/dut/m_axi_rd_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/rd_upscale/s_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/rd_axi4fConnect0_connectAr",
+        "/rd_axi4fConnect0_connectR"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect0_connectAr",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/m_axi_rd_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/s_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect0_connectR",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/s_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/m_axi_rd_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/rd_upscale/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/mux/s_axi_0_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/mux/s_axi_0_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/rd_upscale/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/mux/s_axi_0_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/mux/s_axi_0_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/mux/s_axi_0_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/rd_axi4fConnect1_connectAr",
+        "/rd_axi4fConnect1_connectR",
+        "/rd_axi4fConnect1_nullSourceAw",
+        "/rd_axi4fConnect1_nullSourceW",
+        "/rd_axi4fConnect1_nullSinkB"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1_connectAr",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_0_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1_connectR",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_0_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1_nullSourceAw",
+      "tpe" : "NullSource",
+      "sources" : [
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_0_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1_nullSourceW",
+      "tpe" : "NullSource",
+      "sources" : [
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_0_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_axi4fConnect1_nullSinkB",
+      "tpe" : "NullSink",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_0_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+      ],
+      "children" : [
+      ],
+      "parent" : "/rd_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect0",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_aw",
+          {
+            "path" : "/dut/m_axi_st_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/dut/m_axi_st_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/st_upscale/s_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_b",
+          {
+            "path" : "/dut/m_axi_st_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/st_upscale/s_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/st_upscale/s_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/st_axi4fConnect0_connectAw",
+        "/st_axi4fConnect0_connectW",
+        "/st_axi4fConnect0_connectB"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect0_connectAw",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/m_axi_st_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/s_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect0_connectW",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/m_axi_st_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/s_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect0_connectB",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/s_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/m_axi_st_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_aw",
+          {
+            "path" : "/st_upscale/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/st_upscale/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/mux/s_axi_1_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/mux/s_axi_1_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_b",
+          {
+            "path" : "/st_upscale/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/mux/s_axi_1_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/mux/s_axi_1_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/mux/s_axi_1_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/st_axi4fConnect1_nullSourceAr",
+        "/st_axi4fConnect1_nullSinkR",
+        "/st_axi4fConnect1_connectAw",
+        "/st_axi4fConnect1_connectW",
+        "/st_axi4fConnect1_connectB"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1_nullSourceAr",
+      "tpe" : "NullSource",
+      "sources" : [
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_1_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1_nullSinkR",
+      "tpe" : "NullSink",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_1_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1_connectAw",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_1_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1_connectW",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_1_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_axi4fConnect1_connectB",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_1_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/st_axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/mux/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_aw",
+          {
+            "path" : "/mux/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/mux/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/M_AXI$view_r",
+            "desc" : "View(IO)",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/M_AXI$view_b",
+            "desc" : "View(IO)",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/mux/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_b",
+          {
+            "path" : "/mux/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/M_AXI$view_ar",
+            "desc" : "View(IO)",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/M_AXI$view_aw",
+            "desc" : "View(IO)",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/M_AXI$view_w",
+            "desc" : "View(IO)",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/axi4fConnect0_connectAr",
+        "/axi4fConnect0_connectR",
+        "/axi4fConnect0_connectAw",
+        "/axi4fConnect0_connectW",
+        "/axi4fConnect0_connectB"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0_connectAr",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/M_AXI$view_ar",
+            "desc" : "View(IO)",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0_connectR",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/M_AXI$view_r",
+            "desc" : "View(IO)",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0_connectAw",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/M_AXI$view_aw",
+            "desc" : "View(IO)",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0_connectW",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/M_AXI$view_w",
+            "desc" : "View(IO)",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/axi4fConnect0_connectB",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/M_AXI$view_b",
+            "desc" : "View(IO)",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/sourceTask",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect0",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/dut/rd/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/dut/m_axi_rd_r",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/dut/rd/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/dut/m_axi_rd_ar",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/axi4fConnect0_connectAr",
+        "/dut/axi4fConnect0_connectR"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect0_connectAr",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/m_axi_rd_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect0_connectR",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/m_axi_rd_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect1",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_aw",
+          {
+            "path" : "/dut/st/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/dut/st/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/dut/m_axi_st_b",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_b",
+          {
+            "path" : "/dut/st/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/dut/m_axi_st_aw",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/dut/m_axi_st_w",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/axi4fConnect1_connectAw",
+        "/dut/axi4fConnect1_connectW",
+        "/dut/axi4fConnect1_connectB"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect1_connectAw",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/m_axi_aw",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/m_axi_st_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect1_connectW",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/m_axi_w",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/m_axi_st_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/axi4fConnect1_connectB",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/m_axi_st_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/m_axi_b",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/axi4fConnect1",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_transform1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_transform0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_transform0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/sourceTask",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_zero0_const0",
+      "tpe" : "Const",
+      "sources" : [
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_zero0_interface",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0",
+      "tpe" : "Fold",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "sourceInit",
+          {
+            "path" : "/dut/fork0_fold0_zero0_interface",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "sourceResult",
+          {
+            "path" : "/dut/fork0_fold0_sourceResult",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/sourceData",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "sinkA",
+          {
+            "path" : "/dut/fork0_fold0_sinkA",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "sinkB",
+          {
+            "path" : "/dut/fork0_fold0_sinkB",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/fork0_fold0_stage0_transducerFirstLogic",
+        "/dut/fork0_fold0_stage0_connect0",
+        "/dut/fork0_fold0_stage0_connect1",
+        "/dut/fork0_fold0_stage1_fork0",
+        "/dut/fork0_fold0_stage1_fork0_transform0_sourceBuffer0_queue0",
+        "/dut/fork0_fold0_stage1_fork0_transform0",
+        "/dut/fork0_fold0_stage1_fork0_mux0_sourceBuffer0_queue0",
+        "/dut/fork0_fold0_stage1_fork0_mux0",
+        "/dut/fork0_fold0_stage1_fork0_demux0_sinkBuffer0_queue0",
+        "/dut/fork0_fold0_stage1_fork0_demux0_sourceBuffer0_queue0",
+        "/dut/fork0_fold0_stage1_fork0_demux0",
+        "/dut/fork0_fold0_stage2_fork0",
+        "/dut/fork0_fold0_stage2_fork0_demux0",
+        "/dut/fork0_fold0_stage2_fork0_demux1",
+        "/dut/fork0_fold0_stage2_fork0_mux0"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_join0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_join0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_sourceResult",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_join0",
+      "tpe" : "Join",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/fork0_fold0_sinkA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/fork0_fold0_sinkB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_join0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform1_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_transform1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_transform1_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transform1",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_transform1_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/sourceTask",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0_transducerFirstLogic",
+      "tpe" : "Transducer",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_zero0_interface",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage0_init",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/sourceData",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_transform0_x$1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_mux0_x$11",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_2",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_x$16",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_transform0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_transform0_x$1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_transform0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_transform0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_opB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_mux0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_mux0_x$11",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_mux0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_mux0",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_temp",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/fork0_fold0_stage0_init",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_mux0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_opA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_temp",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_x$16",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage1_fork0_demux0",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_fold0_stage1_fork0_demux0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_fold0_stage0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_opB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_2",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_3",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_mux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_demux0",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_fold0_sinkA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_disposed",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_demux1",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_fold0_stage1_opA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_demux1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_fold0_sinkB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_temp",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_fold0_stage2_fork0_mux0",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/fork0_fold0_sourceResult",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_temp",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_fold0_stage2_fork0_mux0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_fold0_stage1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/fork0_fold0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/axi4fConnect0",
+      "tpe" : "Axi4f_Connect",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/dut/rd/read0/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/dut/rd/m_axi_r",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/dut/rd/read0/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/dut/rd/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/rd/axi4fConnect0_connectAr",
+        "/dut/rd/axi4fConnect0_connectR"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/axi4fConnect0_connectAr",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/m_axi_ar",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/rd/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/axi4fConnect0_connectR",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/m_axi_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/m_axi_r",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/rd/axi4fConnect0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/rd/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/rd/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_2",
+          {
+            "path" : "/dut/rd/fork0_result_2",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/fork0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireLength",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/fork0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireTask",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/fork0_connect2",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/fork0_result_2",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/sourceTask",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/repeat0_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/wireLength",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/repeat0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/repeat0",
+      "tpe" : "Repeat",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/repeat0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireSelect",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/rd/repeat0_count"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireSource0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/drop0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/drop0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireSource1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/drop0",
+      "tpe" : "Drop",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/wireTask",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/drop0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/mux0",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/rd/wireSource0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/rd/wireSource1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/rd/wireSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/repeat0_count",
+      "tpe" : "Count",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/repeat0_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/wireSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/rd/repeat0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/drop0",
+      "tpe" : "Drop",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/taskFiltered",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/taskFiltered",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/rd/read0/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/rd/read0/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/taskAR",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/fork0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/taskR",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_transform0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/ar_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/ar_chunk0/source",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/taskAR",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/ar_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_transform1",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/ar_chunk0/sink",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_transform0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/r_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/r_wireLengthUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/taskR",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/r_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_repeat0",
+      "tpe" : "Repeat",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/r_wireLengthUser",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/r_wireIndexLastUser",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/dut/rd/read0/r_repeat0_count"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_join0",
+      "tpe" : "Join",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/rd/read0/m_axi_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/rd/read0/r_wireIndexLastUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/r_repeat0_count",
+      "tpe" : "Count",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/r_wireLengthUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/r_wireIndexLastUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/dut/rd/read0/r_repeat0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/rd/read0/ar_chunk0/count0",
+      "tpe" : "Count",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/rd/read0/ar_chunk0/source",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/rd/read0/ar_chunk0/sink",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/st/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/st/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/taskAW",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/fork0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/taskB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/aw_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/taskAW",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/m_axi_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/w_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/sourceData",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/m_axi_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/b_transform0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/b_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/b_wireUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/b_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/st/taskB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/b_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/st/b_join0",
+      "tpe" : "Join",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/st/m_axi_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/st/b_wireUser",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/st/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "tpe" : "Axi4f_Buffer",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/mux/s_axi_0_ar",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/mux/s_axi__buffered_0_r",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_aw",
+          {
+            "path" : "/mux/s_axi_0_aw",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/mux/s_axi_0_w",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/mux/s_axi__buffered_0_b",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/mux/s_axi_0_r",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/mux/s_axi__buffered_0_ar",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_b",
+          {
+            "path" : "/mux/s_axi_0_b",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/mux/s_axi__buffered_0_aw",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/mux/s_axi__buffered_0_w",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/mux/s_axi__buffered_0_axi4fBuffer0_arBuffer0_queue0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_connect0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_rBuffer0_queue0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_connect1",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_awBuffer0_queue0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_connect2",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_wBuffer0_queue0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_connect3",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_bBuffer0_queue0",
+        "/mux/s_axi__buffered_0_axi4fBuffer0_connect4"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_arBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_0_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_rBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_0_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_awBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_0_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_connect2",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_wBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_0_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_connect3",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_bBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_0_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_connect4",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_0_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "tpe" : "Axi4f_Buffer",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/mux/s_axi_1_ar",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/mux/s_axi__buffered_1_r",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_aw",
+          {
+            "path" : "/mux/s_axi_1_aw",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/mux/s_axi_1_w",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/mux/s_axi__buffered_1_b",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/mux/s_axi_1_r",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/mux/s_axi__buffered_1_ar",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_b",
+          {
+            "path" : "/mux/s_axi_1_b",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/mux/s_axi__buffered_1_aw",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/mux/s_axi__buffered_1_w",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/mux/s_axi__buffered_1_axi4fBuffer0_arBuffer0_queue0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_connect0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_rBuffer0_queue0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_connect1",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_awBuffer0_queue0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_connect2",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_wBuffer0_queue0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_connect3",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_bBuffer0_queue0",
+        "/mux/s_axi__buffered_1_axi4fBuffer0_connect4"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_arBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_1_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_rBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_1_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_awBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_1_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_connect2",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_wBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi_1_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_connect3",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_bBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi_1_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_connect4",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/s_axi__buffered_1_axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__0_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__0_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect2",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__1_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect3",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__1_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect4",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__0_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect5",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_0_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__0_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect6",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__0_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_0_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect7",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__1_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect8",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__buffered_1_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__1_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/s_axi__connect9",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/s_axi__1_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/s_axi__buffered_1_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0",
+      "tpe" : "Axi4f_Buffer",
+      "sources" : [
+        [
+          "master_ar",
+          {
+            "path" : "/mux/m_axi__ar",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_r",
+          {
+            "path" : "/mux/m_axi_r",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_aw",
+          {
+            "path" : "/mux/m_axi__aw",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_w",
+          {
+            "path" : "/mux/m_axi__w",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_b",
+          {
+            "path" : "/mux/m_axi_b",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "master_r",
+          {
+            "path" : "/mux/m_axi__r",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_ar",
+          {
+            "path" : "/mux/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "master_b",
+          {
+            "path" : "/mux/m_axi__b",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_aw",
+          {
+            "path" : "/mux/m_axi_aw",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ],
+        [
+          "slave_w",
+          {
+            "path" : "/mux/m_axi_w",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/mux/m_axi__axi4fBuffer0_arBuffer0_queue0",
+        "/mux/m_axi__axi4fBuffer0_connect0",
+        "/mux/m_axi__axi4fBuffer0_rBuffer0_queue0",
+        "/mux/m_axi__axi4fBuffer0_connect1",
+        "/mux/m_axi__axi4fBuffer0_awBuffer0_queue0",
+        "/mux/m_axi__axi4fBuffer0_connect2",
+        "/mux/m_axi__axi4fBuffer0_wBuffer0_queue0",
+        "/mux/m_axi__axi4fBuffer0_connect3",
+        "/mux/m_axi__axi4fBuffer0_bBuffer0_queue0",
+        "/mux/m_axi__axi4fBuffer0_connect4"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_arBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_arBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_rBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_rBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_awBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_connect2",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_awBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_wBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_connect3",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_wBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_bBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/m_axi__axi4fBuffer0_connect4",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__axi4fBuffer0_bBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/mux/m_axi__axi4fBuffer0",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_arbiterAR",
+      "tpe" : "ArbiterNs",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/mux/s_axi__0_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/mux/s_axi__1_ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__ar",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/mux/read_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/mux/read_fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/read_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/read_demuxInput",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_fork0_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/read_fork0_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/read_demuxSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/read_demuxR",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/read_demuxInput",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/mux/read_demuxSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/mux/s_axi__0_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/mux/s_axi__1_r",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_queuePort",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/write_queuePort_source",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/write_queuePort_sink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_arbiterAW",
+      "tpe" : "Arbiter",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/mux/s_axi__0_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/mux/s_axi__1_aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__aw",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sinkSelect",
+          {
+            "path" : "/mux/write_queuePort_source",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_muxW",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/mux/s_axi__0_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/mux/s_axi__1_w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/mux/write_queuePort_sink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/m_axi__w",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_fork1",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/m_axi__b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/mux/write_fork1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/mux/write_fork1_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_fork1_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/write_fork1_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/write_demuxInput",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_fork1_connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/write_fork1_result_1",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/mux/write_demuxSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/mux/write_demuxB",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/mux/write_demuxInput",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/mux/write_demuxSelect",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/mux/s_axi__0_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/mux/s_axi__1_b",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/s_axi_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_transform0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/read_addressGenerator/source",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/read_ar_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/m_axi_ar",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_ar_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/read_addressGenerator/sink",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/read_ewireOffset",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_r_join0",
+      "tpe" : "Join",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/rd_upscale/m_axi_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/rd_upscale/read_ewireOffset",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/s_axi_r",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/rd_upscale/read_addressGenerator/transducer",
+      "tpe" : "Transducer",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/rd_upscale/read_addressGenerator/source",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/rd_upscale/read_addressGenerator/sink",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/s_axi_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/st_upscale/write_aw_fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/st_upscale/write_aw_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_transform0_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/write_aw_fork0_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/write_addressGenerator/source",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/write_aw_fork0_transform0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/write_aw_fork0_transform0_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_fork0_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/write_aw_fork0_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/m_axi_aw",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_aw_transform0",
+      "tpe" : "Transform",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/write_addressGenerator/sink",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/write_ewireOffset",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_w_join0",
+      "tpe" : "Join",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/st_upscale/s_axi_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/st_upscale/write_ewireOffset",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/m_axi_w",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_b_connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/m_axi_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/s_axi_b",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/st_upscale/write_addressGenerator/transducer",
+      "tpe" : "Transducer",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/st_upscale/write_addressGenerator/source",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/st_upscale/write_addressGenerator/sink",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    }
+  ],
+  "children" : [
+  ],
+  "args" : {
+    
+  }
+}

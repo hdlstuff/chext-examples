@@ -94,10 +94,10 @@ private:
         };
 
         SC_SPAWN_TO(j) {
-            dut.io_sourceSelect.send({ .sourceId = 0, .count = 3 });
-            dut.io_sourceSelect.send({ .sourceId = 1, .count = 7 });
-            dut.io_sourceSelect.send({ .sourceId = 0, .count = 5 });
-            dut.io_sourceSelect.send({ .sourceId = 1, .count = 7 });
+            dut.io_sourceSelect.send({ .count = 3, .sourceId = 0 });
+            dut.io_sourceSelect.send({ .count = 7, .sourceId = 1 });
+            dut.io_sourceSelect.send({ .count = 5, .sourceId = 0 });
+            dut.io_sourceSelect.send({ .count = 7, .sourceId = 1 });
         };
 
         j.wait();

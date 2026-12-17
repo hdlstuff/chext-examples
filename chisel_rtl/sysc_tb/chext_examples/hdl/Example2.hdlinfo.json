@@ -67,14 +67,14 @@
             "name" : "Source",
             "entries" : [
               {
-                "path" : "data",
-                "width" : 8,
-                "tpe" : "UInt<8>"
-              },
-              {
                 "path" : "last",
                 "width" : 1,
                 "tpe" : "Bool"
+              },
+              {
+                "path" : "data",
+                "width" : 8,
+                "tpe" : "UInt<8>"
               }
             ]
           },
@@ -82,9 +82,9 @@
             "name" : "Sink",
             "entries" : [
               {
-                "path" : "data",
-                "width" : 8,
-                "tpe" : "UInt<8>"
+                "path" : "last",
+                "width" : 1,
+                "tpe" : "Bool"
               },
               {
                 "path" : "length",
@@ -92,9 +92,9 @@
                 "tpe" : "UInt<32>"
               },
               {
-                "path" : "last",
-                "width" : 1,
-                "tpe" : "Bool"
+                "path" : "data",
+                "width" : 8,
+                "tpe" : "UInt<8>"
               }
             ]
           }

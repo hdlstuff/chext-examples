@@ -70,9 +70,9 @@ private:
 
         auto sendString = [this](const std::string& s) {
             for (auto c : s) {
-                dut.source.send({ .data = (unsigned char)c, .last = false });
+                dut.source.send({ .last = false, .data = (unsigned char)c });
             }
-            dut.source.send({ .data = 0, .last = true });
+            dut.source.send({ .last = true, .data = 0 });
         };
 
         SC_SPAWN_TO(j) {

@@ -98,7 +98,7 @@
             "name" : "Task",
             "entries" : [
               {
-                "path" : "ptrArray",
+                "path" : "ptrResult",
                 "width" : 64,
                 "tpe" : "UInt<64>"
               },
@@ -108,7 +108,7 @@
                 "tpe" : "UInt<64>"
               },
               {
-                "path" : "ptrResult",
+                "path" : "ptrArray",
                 "width" : 64,
                 "tpe" : "UInt<64>"
               }

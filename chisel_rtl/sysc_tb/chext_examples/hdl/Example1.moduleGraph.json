@@ -1,0 +1,159 @@
+{
+  "name" : "Example1",
+  "path" : "/",
+  "sources" : [
+    {
+      "path" : "/io_sourceB",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/io_sourceA",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/io_sourceSelect",
+      "tpe" : "chext.elastic.Interface[AnonymousBundle]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "sinks" : [
+    {
+      "path" : "/io_sink",
+      "tpe" : "chext.elastic.Interface[UInt<32>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "wires" : [
+    {
+      "path" : "/ewire0",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "components" : [
+    {
+      "path" : "/repeat0",
+      "tpe" : "Repeat",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/io_sourceSelect",
+            "desc" : "IO",
+            "boundary" : true
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/ewire0",
+            "desc" : "Wire",
+            "boundary" : true
+          }
+        ]
+      ],
+      "children" : [
+        "/repeat0_count"
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/io_sourceA",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/io_sourceB",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/ewire0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/io_sink",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/repeat0_count",
+      "tpe" : "Count",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/io_sourceSelect",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/ewire0",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "/repeat0",
+      "args" : {
+        
+      }
+    }
+  ],
+  "children" : [
+  ],
+  "args" : {
+    
+  }
+}

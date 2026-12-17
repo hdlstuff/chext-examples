@@ -32,7 +32,7 @@ class Example2 extends Module with chext.TestBenchTop {
       out.data := rLastData
       out.length := rLastDataLength
       out.last := in.last
-      
+
       when(rLastDataValid) {
         when(in.data === rLastData && !in.last) {
           consume { rLastDataLength := rLastDataLength + 1.U }

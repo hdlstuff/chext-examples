@@ -1,0 +1,500 @@
+{
+  "name" : "Example4",
+  "path" : "/",
+  "sources" : [
+    {
+      "path" : "/sourceTask",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "sinks" : [
+    {
+      "path" : "/sinkResult",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "wires" : [
+    {
+      "path" : "/dut/sourceTask",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/sinkResult",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transducer_result",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_inputFork",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/wireSel",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_result",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_mux_result",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sinkBuffer0_queueSource",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/wireA",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sinkBuffer1_queueSource",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/wireB",
+      "tpe" : "chext.elastic.Interface[Example4_Data]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_mux_sourceBuffer0_queueSink",
+      "tpe" : "chext.elastic.Interface[UInt<1>]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "components" : [
+    {
+      "path" : "/connect0",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/sourceTask",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/connect1",
+      "tpe" : "Connect",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/sinkResult",
+            "desc" : "ChildIO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/sourceTask",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_transducer_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_inputFork",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_transducer",
+      "tpe" : "Transducer",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_transducer_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/wireSel",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork",
+      "tpe" : "Fork",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/wireSel",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_selectFork_demux_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_selectFork_mux_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sinkBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/wireA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sinkBuffer1_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sinkBuffer1_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/wireB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_selectFork_demux_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_demux",
+      "tpe" : "Demux",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_inputFork",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink_0",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sinkBuffer0_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sink_1",
+          {
+            "path" : "/dut/fork0_selectFork_demux_sinkBuffer1_queueSource",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_mux_sourceBuffer0_queue0",
+      "tpe" : "Queue",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/dut/fork0_selectFork_mux_result",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/fork0_selectFork_mux_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    },
+    {
+      "path" : "/dut/fork0_selectFork_mux",
+      "tpe" : "Mux",
+      "sources" : [
+        [
+          "source_0",
+          {
+            "path" : "/dut/wireB",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "source_1",
+          {
+            "path" : "/dut/wireA",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ],
+        [
+          "sourceSelect",
+          {
+            "path" : "/dut/fork0_selectFork_mux_sourceBuffer0_queueSink",
+            "desc" : "Wire",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/dut/sinkResult",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    }
+  ],
+  "children" : [
+  ],
+  "args" : {
+    
+  }
+}

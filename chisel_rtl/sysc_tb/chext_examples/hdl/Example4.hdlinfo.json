@@ -1,0 +1,100 @@
+{
+  "name" : "Example4",
+  "ports" : [
+    {
+      "name" : "clock",
+      "direction" : "input",
+      "kind" : "clock",
+      "sensitivity" : "clockRising",
+      "isBus" : false,
+      "busRange" : [
+        0,
+        0
+      ],
+      "frequencyMHz" : 100.0,
+      "associatedClock" : "",
+      "associatedReset" : "reset",
+      "args" : {
+        
+      }
+    },
+    {
+      "name" : "reset",
+      "direction" : "input",
+      "kind" : "reset",
+      "sensitivity" : "resetActiveHigh",
+      "isBus" : false,
+      "busRange" : [
+        0,
+        0
+      ],
+      "frequencyMHz" : 100.0,
+      "associatedClock" : "clock",
+      "associatedReset" : "",
+      "args" : {
+        
+      }
+    }
+  ],
+  "interfaces" : [
+    {
+      "name" : "sourceTask",
+      "role" : "source",
+      "kind" : "readyValid[Task]",
+      "associatedClock" : "clock",
+      "associatedReset" : "reset",
+      "args" : {
+        
+      }
+    },
+    {
+      "name" : "sinkResult",
+      "role" : "sink",
+      "kind" : "readyValid[Result]",
+      "associatedClock" : "clock",
+      "associatedReset" : "reset",
+      "args" : {
+        
+      }
+    }
+  ],
+  "args" : {
+    "encodedDataList" : {
+      "typeName" : "chext.util.EncodedDataList",
+      "obj" : {
+        "seq" : [
+          {
+            "name" : "Task",
+            "entries" : [
+              {
+                "path" : "last",
+                "width" : 1,
+                "tpe" : "Bool"
+              },
+              {
+                "path" : "data",
+                "width" : 64,
+                "tpe" : "UInt<64>"
+              }
+            ]
+          },
+          {
+            "name" : "Result",
+            "entries" : [
+              {
+                "path" : "last",
+                "width" : 1,
+                "tpe" : "Bool"
+              },
+              {
+                "path" : "data",
+                "width" : 64,
+                "tpe" : "UInt<64>"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
