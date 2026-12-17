@@ -69,7 +69,7 @@ private:
         sc_join j;
 
         SC_SPAWN_TO(j) {
-            dut.sourceTask.send({ .ptrArray = 0, .uLength = 8, .ptrResult = 0x100 });
+            dut.sourceTask.send({ .ptrResult = 0x100, .uLength = 8, .ptrArray = 0 });
         };
 
         SC_SPAWN_TO(j) {

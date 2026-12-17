@@ -97,14 +97,14 @@
             "name" : "SourceSelect",
             "entries" : [
               {
-                "path" : "sourceId",
-                "width" : 1,
-                "tpe" : "UInt<1>"
-              },
-              {
                 "path" : "count",
                 "width" : 8,
                 "tpe" : "UInt<8>"
+              },
+              {
+                "path" : "sourceId",
+                "width" : 1,
+                "tpe" : "UInt<1>"
               }
             ]
           },

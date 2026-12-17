@@ -11,7 +11,7 @@ class Example0 extends Module with chext.TestBenchTop {
     val sink0 = e.Sink(UInt(32.W))
     val sink1 = e.Sink(UInt(32.W))
   })
-  
+
   val fork0 = new e.Fork(e.SourceBuffer(io.source)) {
     fork(in + 9.U) :=> e.SinkBuffer(io.sink0)
     fork(in + 87.U) :=> e.SinkBuffer(io.sink1)

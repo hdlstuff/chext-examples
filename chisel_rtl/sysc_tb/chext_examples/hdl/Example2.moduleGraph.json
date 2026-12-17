@@ -1,0 +1,61 @@
+{
+  "name" : "Example2",
+  "path" : "/",
+  "sources" : [
+    {
+      "path" : "/source",
+      "tpe" : "chext.elastic.Interface[Example2_In]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "sinks" : [
+    {
+      "path" : "/sink",
+      "tpe" : "chext.elastic.Interface[Example2_Out]",
+      "args" : {
+        
+      }
+    }
+  ],
+  "wires" : [
+  ],
+  "components" : [
+    {
+      "path" : "/transducer0",
+      "tpe" : "Transducer",
+      "sources" : [
+        [
+          "source",
+          {
+            "path" : "/source",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "sinks" : [
+        [
+          "sink",
+          {
+            "path" : "/sink",
+            "desc" : "IO",
+            "boundary" : false
+          }
+        ]
+      ],
+      "children" : [
+      ],
+      "parent" : "",
+      "args" : {
+        
+      }
+    }
+  ],
+  "children" : [
+  ],
+  "args" : {
+    
+  }
+}

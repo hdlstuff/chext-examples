@@ -66,13 +66,20 @@ function(generate_tb)
             ${GEN_TB_TARGET_NAME}
             SYSTEMC
             SOURCES ${CMAKE_SOURCE_DIR}/hdl/${MODULE}.sv
-            VERILATOR_ARGS -I${CMAKE_SOURCE_DIR}/common/hdl ${GEN_TB_VERILATOR_ARGS}
+            VERILATOR_ARGS -I${CMAKE_SOURCE_DIR}/common/hdl -I${CHEXT_TEST_HDL_DIR} ${GEN_TB_VERILATOR_ARGS}
         )
 
         hdlscw(
             TARGET ${GEN_TB_TARGET_NAME}
             HDLINFO ${CMAKE_SOURCE_DIR}/hdl/${MODULE}.hdlinfo.json
             ARGS -r ${CMAKE_SOURCE_DIR}/protocols.py
+        )
+
+        # module graph path for chext_test::deadlock::registerModule
+        target_compile_definitions(
+            ${GEN_TB_TARGET_NAME}
+            PRIVATE
+            MODULE_GRAPH="${CMAKE_SOURCE_DIR}/hdl/${MODULE}.moduleGraph.json"
         )
     endforeach()
 endfunction()
@@ -113,5 +120,12 @@ generate_tb(
     TARGET_NAME chext_examples.Example3
     CPP_SOURCES chext_examples/Example3.cpp
     HDL_MODULES chext_examples/Example3
+    VERILATOR_ARGS --trace
+)
+
+generate_tb(
+    TARGET_NAME chext_examples.Example4
+    CPP_SOURCES chext_examples/Example4.cpp
+    HDL_MODULES chext_examples/Example4
     VERILATOR_ARGS --trace
 )
